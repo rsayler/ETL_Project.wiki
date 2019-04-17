@@ -39,5 +39,11 @@ Create a new MySQL database named 'SouthAmericaHappiness_Analysis' that is to co
 - Source: 6_CreateAnalysisDatabase.sql
 - Environment: MySQL Workbench
 
+## 7 Load: Results
+Creates a new table, "HappinessResults", in the 'SouthAmericaHappiness_Analysis' MySQL database that contains the transformed data from the 'WorldBank_GenderParityIndex_2016', 'StudyCountry' and 'Gallup_World_Happiness" tables 
+found in the 'SouthAmericaHappiness_Raw' MySQL database.
+
+- Source: 7_Load_Results.sql
+- Environment: MySQL Workbench 
 
 
