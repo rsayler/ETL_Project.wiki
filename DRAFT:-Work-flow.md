@@ -33,5 +33,11 @@ A new table within the 'SouthAmericaHappiness_Raw' MySQL database named 'WorldBa
   
 
 # Load
+## 6 Create Analysis Database
+Create a new MySQL database named 'SouthAmericaHappiness_Analysis' that is to contain the datasets used for the analysis.
+
+- Source: 6_CreateAnalysisDatabase.sql
+- Environment: MySQL Workbench
+
 
 
