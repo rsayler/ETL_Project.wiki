@@ -22,15 +22,15 @@ The 'StudyCountry' table is created within the 'SouthAmericaHappiness_Raw' MySQL
 
 - Source: 4_Extract_StudyAreaCountries.ipynb
 - Environment: Jupyter Notebook
+  
 
 # Transform
 ## 5 Transform: World Bank Data
-A new table within the 'SouthAmericaHappiness_Raw' MySQL database named 'WorldBank_GenderParity_2016' that contains the World Bank data for just the year 2016.  Then within this new table, the names have the countries are updated to ensure it matches the other data sources.
+A new table within the 'SouthAmericaHappiness_Raw' MySQL database named 'WorldBank_GenderParityIndex_2016' that contains the World Bank data for just the year 2016.  Then within this new table, the names have the countries are updated to ensure it matches the other data sources.
 
 - Source: 5_Transform_WorldBank.sql
 - Environment: MySQL Workbench
-
-
+  
 
 # Load
 
