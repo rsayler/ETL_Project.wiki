@@ -30,7 +30,13 @@ A new table within the 'SouthAmericaHappiness_Raw' MySQL database named 'WorldBa
 
 - Source: 5_Transform_WorldBank.sql
 - Environment: MySQL Workbench
-  
+
+## 6 Transform: Join Datasets
+A new table, 'HappinessResults' is to be created in the 'SouthAmericaHappiness_Raw' MySQL database that joins together the data form the 'WorldBank_GenderParityIndex_2016', 'StudyCountry' and 'Gallup_World_Happiness" tables.  Records that had NULL values for the World Bank Gender Parity Index are not include.  
+
+- Source: 6_Transform_JoinTables.sql
+- Environment: MySQL Workbench
+
 
 # Load
 ## 6 Create Analysis Database
